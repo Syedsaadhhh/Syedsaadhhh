@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Syed Muhammad Saad</title>
+  <desc id="desc">AI Agent Engineer, Full-Stack Developer and Cybersecurity researcher. Founder of Omniasec Labs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b18"/>
+      <stop offset="0.55" stop-color="#0d1530"/>
+      <stop offset="1" stop-color="#160d2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1e2a4a" stroke-width="1"/>
+    </pattern>
+    <style>
+      .name { font: 700 54px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; fill: #f1f5f9; letter-spacing: 0.5px; }
+      .role { font: 500 22px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; fill: #cbd5e1; }
+      .mono { font: 500 17px 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; fill: #67e8f9; }
+      .tag  { font: 600 13px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #c4b5fd; letter-spacing: 1.5px; }
+      .edge { stroke: url(#accent); stroke-width: 1.6; fill: none; stroke-dasharray: 6 8; animation: flow 3s linear infinite; opacity: 0.75; }
+      .node { fill: #0b1226; stroke: #22d3ee; stroke-width: 2; }
+      .core { fill: #22d3ee; animation: pulse 2.4s ease-in-out infinite; }
+      .core2 { fill: #a78bfa; animation: pulse 2.4s ease-in-out 1.2s infinite; }
+      .cursor { animation: blink 1.1s steps(1) infinite; fill: #67e8f9; }
+      @keyframes flow { to { stroke-dashoffset: -28; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @keyframes blink { 50% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .edge, .core, .core2, .cursor { animation: none; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)" opacity="0.55"/>
+  <rect x="0" y="316" width="1200" height="4" fill="url(#accent)"/>
+
+  <!-- Left: identity -->
+  <text x="64" y="78" class="tag">OMNIASEC LABS · FOUNDER &amp; LEAD ENGINEER</text>
+  <text x="64" y="146" class="name">Syed Muhammad Saad</text>
+  <text x="64" y="186" class="role">AI Agent Engineer  ·  Full-Stack Developer  ·  Cybersecurity</text>
+  <rect x="64" y="214" width="660" height="44" rx="10" fill="#0a1022" stroke="#1f2d52"/>
+  <text x="84" y="242" class="mono">$ building agents that act, and the guardrails that stop them<tspan class="cursor">▍</tspan></text>
+
+  <!-- Right: agent graph with a shield at the centre -->
+  <circle cx="960" cy="160" r="120" fill="url(#glow)"/>
+  <path class="edge" d="M960 160 L840 80"/>
+  <path class="edge" d="M960 160 L1090 78"/>
+  <path class="edge" d="M960 160 L1110 220"/>
+  <path class="edge" d="M960 160 L830 236"/>
+  <path class="edge" d="M840 80 L1090 78"/>
+  <path class="edge" d="M830 236 L1110 220"/>
+
+  <g>
+    <circle class="node" cx="840" cy="80" r="16"/><circle class="core" cx="840" cy="80" r="6"/>
+    <circle class="node" cx="1090" cy="78" r="16"/><circle class="core2" cx="1090" cy="78" r="6"/>
+    <circle class="node" cx="1110" cy="220" r="16"/><circle class="core" cx="1110" cy="220" r="6"/>
+    <circle class="node" cx="830" cy="236" r="16"/><circle class="core2" cx="830" cy="236" r="6"/>
+  </g>
+
+  <!-- Shield -->
+  <path d="M960 112 L1000 128 V162 C1000 188 982 206 960 214 C938 206 920 188 920 162 V128 Z"
+        fill="#0b1226" stroke="url(#accent)" stroke-width="3"/>
+  <path d="M943 162 L956 175 L979 149" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="1160" y="296" text-anchor="end" class="tag">TOOL-USING AGENTS · TRUST BOUNDARIES · VERIFICATION</text>
+</svg>
